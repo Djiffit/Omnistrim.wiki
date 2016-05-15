@@ -2,6 +2,9 @@
 
 [Omnistrim](http://omnistrim.herokuapp.com) pyrkii yhdistämään eri videotoistopalveluiden videoita samalle sivustolle, ja tarjoamaan sivun kattavan keskusteluhuoneen, joka myös toimii yksityisviestejen ja eri järjestöjen sisäisten viestien lähettelyyn.
 
+Testitunnukset, joilla tilit linkitetty: 
+nimi: Testaaja, salasana: testaaja
+
 Sivustolla on [käyttöohje Lontoon kielellä](http://omnistrim.herokuapp.com/help), mutta päätoiminnallisuudet:
 * Käyttäjän luonti/kirjautuminen
 * Eri streamien avaaminen
