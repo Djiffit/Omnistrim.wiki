@@ -20,6 +20,6 @@ Sivustolla on [käyttöohje Lontoon kielellä](http://omnistrim.herokuapp.com/he
 
 [Lopulta datamalli oli tämänsuuntainen](https://github.com/Djiffit/Omnistrim/blob/master/dokumentaatio/erd.pdf)
 
-Automaattinen testaus jäi puuttumaan ainakin autentikoinneista, joiden toiminnallisuus on lähinnä todettu manuaalisesti testaamalla. Myös eri nappuloiden toimintaa ei ole testattu automaattisesti, eikä myöskään viestien ilmestymistä sivulla niitä lähetettäessä. Muuten päätoiminnallisuudet on käyty läpi hyväksymätestien avulla.
+Automaattinen testaus jäi puuttumaan ainakin autentikoinneista, joiden toiminnallisuus on lähinnä todettu manuaalisesti testaamalla. Myös eri nappuloiden toimintaa ei ole testattu automaattisesti, eikä myöskään viestien ilmestymistä sivulla niitä lähetettäessä. Muuten päätoiminnallisuudet on käyty läpi hyväksymätestien avulla. Vielä kuitenkin bugeja löytyy ainakin ryhmien sivulla chattiin ilmestyy viestit, joiden ei edes pitäisi näkyä kun ei ole ryhmän jäsen ja laatikkokin on aivan vinksallaan. Varmasti on vielä muitakin joita ei vain ole löytynyt.
 
 [Tuntikirjanpito täällä](https://github.com/Djiffit/Omnistrim/blob/master/dokumentaatio/tuntikirjanpito.md) sekä [täällä](https://github.com/Djiffit/Omnistrim/wiki/Tuntikirjanpito)
