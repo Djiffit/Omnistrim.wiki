@@ -11,7 +11,9 @@ Sivustolla on [käyttöohje Lontoon kielellä](http://omnistrim.herokuapp.com/he
 * Keskustelu tukee seurojen välistä keskustelua (/lyhennys -viesti-) sekä yksityisviestejä (/w nimi -viesti)
 * Omia seuroja voi luoda ja olemassaoleviin voi liittyä
 * Etusivu näyttää top100 Twitch lähetystä ja mahdollisesti Twitch seuratut kanavat ja tilatut Youtube kanavat, jos tilit on linkitetty 
+
 ![Alkuperäinen suunnitelma](https://github.com/Djiffit/Omnistrim/blob/master/dokumentaatio/SuunnitelmaKaavio.png)
+
 [Lopulta datamalli oli tämänsuuntainen](https://github.com/Djiffit/Omnistrim/blob/master/dokumentaatio/erd.pdf)
 
 Automaattinen testaus jäi puuttumaan ainakin autentikoinneista, joiden toiminnallisuus on lähinnä todettu manuaalisesti testaamalla. Myös eri nappuloiden toimintaa ei ole testattu automaattisesti, eikä myöskään viestien ilmestymistä sivulla niitä lähetettäessä. Muuten päätoiminnallisuudet on käyty läpi hyväksymätestien avulla.
