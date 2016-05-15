@@ -1,5 +1,6 @@
+[![Code Climate](https://codeclimate.com/github/Djiffit/Omnistrim/badges/gpa.svg)](https://codeclimate.com/github/Djiffit/Omnistrim)[![Travis](https://travis-ci.org/Djiffit/Omnistrim.svg?branch=master)](https://travis-ci.org/Djiffit/Omnistrim.svg?branch=master) [![Coverage Status](https://coveralls.io/repos/github/Djiffit/Omnistrim/badge.svg?branch=master)](https://coveralls.io/github/Djiffit/Omnistrim?branch=master)
 
-Omnistrim pyrkii yhdistämään eri videotoistopalveluiden videoita samalle sivustolle, ja tarjoamaan sivun kattavan keskusteluhuoneen, joka myös toimii yksityisviestejen ja eri järjestöjen sisäisten viestien lähettelyyn.
+[Omnistrim](http://omnistrim.herokuapp.com) pyrkii yhdistämään eri videotoistopalveluiden videoita samalle sivustolle, ja tarjoamaan sivun kattavan keskusteluhuoneen, joka myös toimii yksityisviestejen ja eri järjestöjen sisäisten viestien lähettelyyn.
 
 Sivustolla on [käyttöohje Lontoon kielellä](http://omnistrim.herokuapp.com/help), mutta päätoiminnallisuudet:
 * Käyttäjän luonti/kirjautuminen
@@ -8,7 +9,7 @@ Sivustolla on [käyttöohje Lontoon kielellä](http://omnistrim.herokuapp.com/he
 * Twitch ja Youtube tilin yhdistäminen
 * Suosikki toiminnallisuus ja Twitch Seuraa toiminnallisuus toimivat samalla napilla, jos tili on yhdistetty
 * Keskustelun viesteistä tallentuu lokit 
-* Keskustelu tukee seurojen välistä keskustelua (/lyhennys -viesti-) sekä yksityisviestejä (/w nimi -viesti)
+* Keskustelu tukee seurojen välistä keskustelua (/lyhennys -viesti-) sekä yksityisviestejä (/w nimi -viesti), kaikkia viestejä voi myös suodattaa tarpeen vaatiessa
 * Omia seuroja voi luoda ja olemassaoleviin voi liittyä
 * Etusivu näyttää top100 Twitch lähetystä ja mahdollisesti Twitch seuratut kanavat ja tilatut Youtube kanavat, jos tilit on linkitetty 
 
